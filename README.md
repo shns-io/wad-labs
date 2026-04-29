@@ -41,4 +41,4 @@ php/
   </tbody>
 </table>
 
-> "Would you rather, have a good thing and lose it or not to have it at all?" _Shanice_
+> "Not all who wander are lost" _J.R.R Tolkien_
