@@ -20,7 +20,7 @@ php/
 
 ## The Adventurer (Me)
 
-<h2 align="center"> Shanice Mbenge Mbaluka </h2>
+<h2 align="center"> Shanice Mbaluka </h2>
 <table>
   <tbody>
     <tr>
@@ -32,7 +32,7 @@ php/
     <tr>
       <td>
         <ul>
-          <li>Shan</li>
+          <li>Shanice</li>
           <li>220832</li>
           <li>mbaluka.shanice@strathmore.edu</li>
         </ul>
@@ -41,4 +41,4 @@ php/
   </tbody>
 </table>
 
-> "Not all who wander are lost" _J.R.R Tolkien_
+> "Would you rather, have a good thing and lose it or not to have it at all?" _Shanice_
