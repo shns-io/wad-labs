@@ -41,4 +41,4 @@ php/
   </tbody>
 </table>
 
-> "Would you rather, have a good thing and lose it or not have it at all?" _Shanice_
+> "I am my own." _J_
