@@ -1,20 +1,3 @@
-/* ============================================================
-   GTA VI FAN PAGE COLOR SYSTEM
-   Inspired by the official GTA VI visual style
-   ============================================================ 
-  
-   CSS Colors
-    - named e.g. blue, green (limited)
-    - hex - use hexadecimal values (0-9A-F) e.g. #RRGGBB #FFFFFF(white), #000000(black) - (Most common in web design)
-    - rgb - use 0-255 e.g. rgb(255,255,255) -white, rgb(0,0,0) - black
-    - rgba same as rgb but includes a transparency value between 0-1 (0 = invisible 1 = fully visible) (last item) e.g rgba(25,55,66,0.5) 
-*/
-
-/*
-:root targets the <html> element.
-It is the highest-level element on the page.
-Variables defined here become available everywhere in the stylesheet.
-*/
 
 :root {
 
@@ -64,14 +47,7 @@ Variables defined here become available everywhere in the stylesheet.
     --col-muted: #7ea0b3;
 }
 
-body{
-    font-family:'Alice', sans-serif ;
-    font-size:12px ;
-    font-weight: 400;
-    font-style:normal ;
-}
 
-/*group selector*/
-h1,h2 { 
-font-family: 'Sacramento', serif;
+body{
+    color: var(--col-coral)
 }
