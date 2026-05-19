@@ -237,3 +237,27 @@ h2 {
    border-bottom-style: solid;
    border-bottom-width: 2px;
 }
+
+main ul, main ol {
+   padding-left: 24px;
+   color: var(--col-cream);
+}
+
+main li {
+   margin-left: 4px;
+}
+
+/* Pseudo-class targeting first specific item of list groups */
+li:first-child {
+   color: var(--col-pink-soft);
+   font-weight: bold;
+}
+
+/* Pseudo-elements targeting individual structural bullet components (markers) */
+main ul li::marker {
+   color: var(--col-coral); /* Bullet points turn coral */
+}
+
+main ol li::marker {
+   color: var(--col-coral); /* Numbers inside ordered list turn coral pink */
+}
