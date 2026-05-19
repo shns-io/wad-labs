@@ -53,6 +53,8 @@ Variables defined here become available everywhere in the stylesheet.
     --col-amber: #ffc46b;
     /* light purple */
     --col-justpurp: #a561b4;
+    --col-darkpurp: #641e74;
+
 
     /* ===============================
        TEXT COLORS
@@ -108,7 +110,7 @@ header h1{
    /*
       Units
    */   
-   font-size: 3.5rem; /*3.5*16px , parent font size*/
+   font-size: 3.5em; /*3.5*16px , parent font size*/
    letter-spacing: 8px;
    text-transform: uppercase;
    color: var(--col-justpurp);
@@ -178,4 +180,60 @@ nav ul li a {
 nav ul li a:hover {
    background-color: var(--col-pink-soft);
    border-color: var(--col-justpurp);
+}
+
+main {
+   /* Centers the core layout block with an upper boundary limit */
+   max-width: 960px;
+   margin-right: auto;
+   margin-left: auto;
+   margin-top: 20px;
+   margin-bottom: 20px;
+}
+
+section {
+   margin-bottom: 30px;
+   padding: 32px;
+   background-color: var(--col-justpurp); /* Creates light card panels */
+   border-radius: 5px;
+   
+   /* Creates a distinct thick accent border on the left side of every card block */
+   border-left-style: solid;
+   border-left-color: var(--col-coral);
+   border-left-width: 7px;
+   
+   /* Fluid transition configurations for interactive states */
+   transition-property: border-color;
+   transition-duration: 2s;
+   transition-timing-function: ease;
+   /* Shorthand consolidation variant */
+   transition: border-color 2s ease;
+}
+
+/* Hovering turns left borders smoothly from coral pink to cyan  */
+section:hover {
+   border-left-color: var(--col-cyan);
+}
+
+p {
+   color: var(--col-cream); /* Targets text readability inside dark panels */
+}
+
+h5 {
+   color: var(--col-amber); /* Styles individual sub-headings */
+}
+
+main b {
+   color: var(--col-coral); /* Inline bold highlighted words turn pink */
+}
+
+main i {
+   color: var(--col-cyan); /* Inline italic words turn cyan blue */
+}
+
+h2 {
+   color: var(--col-sunset);
+   border-bottom: 2px solid var(--col-amber);
+   border-bottom-style: solid;
+   border-bottom-width: 2px;
 }
