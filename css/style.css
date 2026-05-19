@@ -247,8 +247,8 @@ main li {
    margin-left: 4px;
 }
 
-/* Pseudo-class targeting first specific item of list groups */
-li:first-child {
+/* Pseudo-class selector */
+section li first-child {
    color: var(--col-pink-soft);
    font-weight: bold;
 }
@@ -288,3 +288,36 @@ hr{
 article h4{
    border-bottom: 2px solid var(--col-coral);
 }
+
+main{
+   padding-left: 10px;
+   padding-right: 10px;
+}
+
+/* Mobile Devices */
+@media screen and (max-width: 600px) {
+   .characters-grid{
+      grid-template-columns: 1fr; /* Grid drops from 2-columns down to a single column stack */
+   }
+
+   nav ul{
+      flex-direction: column; /* Navigation menu links stack vertically on small screens */
+      padding: 10px;
+   }
+}
+
+/* Large Mobile Devices 
+@media screen and (min-width: 481px) and (max-width: 600px) {}
+*/
+
+/* Tablets */
+@media screen and (min-width: 601px) and (max-width: 768px) {}
+
+/* Small Laptops */
+@media screen and (min-width: 769px) and (max-width: 1023px) {}
+
+/* Desktop Screens */
+@media screen and (min-width: 1024px) and (max-width: 1279px) {}
+
+/* Wide Screens */
+@media screen and (min-width: 1280px) {}
