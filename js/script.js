@@ -336,5 +336,100 @@ let wishlistItems = document.querySelector("#wishlistItems"); // Unordered list 
 
 addWishListButton.addEventListener("click", event => {
     event.preventDefault(); // stop the form from being submitted
-    console.log("You typed:"+ wishlistInput.value);
+      // we only want to addd when there is a value in the wishlistinput
+    if(wishlistInput.value != ""){
+        console.log("You typed: "+ wishlistInput.value);
+
+        // dynamic create elements
+        let li = document.createElement("li");
+        let button = document.createElement('button');
+        li.textContent = wishlistInput.value; //<li> TEXT CONTENT </li>
+        button.textContent = "Delete"; //<button> Delete </button>
+
+        // add an eventlistener for the new element
+        button.addEventListener("click", event => {
+            li.remove();
+        });
+
+        // add the button to the li
+        li.appendChild(button); // <li> textcontent <button></button> </li>
+        // add the new li to the existing ul(unordered list)
+        wishlistItems.appendChild(li);
+        // we clear the wishlistinput
+        wishlistInput.value = "";
+
+    }else{
+        alert("Please type a wish");
+    }
+
+
+});
+
+// case 6b - remove elements from the list
+let deleteButtons = document.querySelectorAll("#wishlistItems button");
+console.log(deleteButtons);
+
+let firstDeleteButton = document.querySelector("#wishlistItems button");
+console.log(firstDeleteButton);
+// deleteButtons is a Nodelist (a.k.a) 1 or many buttons as a list []
+deleteButtons.forEach(button => {
+    //one button at a time
+    button.addEventListener("click", event => {
+        //console.log("delete button has been clicked");
+        button.parentElement.remove();
+        // <li>
+        //     Something <button> Delete </button>
+        // </li>
+        // button.closest("li").remove();
+    });
+});
+
+// case 7 - form submit, show the submitted details on the page
+let feedbackForm = document.querySelector("#feedbackForm"); //form
+let feedbackOutput = document.querySelector("#feedbackOutput"); //div
+
+feedbackForm.addEventListener("submit", event => {
+    //prevent the form from being submitted normally
+    event.preventDefault();
+    // console.log("form submitted");
+
+    // get the form inputs
+    let nameInput = document.querySelector("#fanName");
+    let emailInput = document.querySelector("#fanEmail");
+    let messageInput = document.querySelector("#fanMessage");
+
+    // make it clear for you
+    let name = nameInput.value;
+    let email = emailInput.value;
+    let message = messageInput.value;
+    //here - validate, names can only be letters and space A N
+    // regex
+    // update the div (feedbackOutput) with the values
+    feedbackOutput.innerHTML = 
+        "<b>Feedback Submitted</b><br>" +
+        "<p>Name: " + name + "</p>" +
+        "<p>Email: " + email + "</p>" +
+        "<p>Message: " + message + "</p>";
+
+    // clear the input fields on the form
+    nameInput.value = "";
+    emailInput.value = "";
+    messageInput.value = "";
+
+    // bonus
+    feedbackOutput.classList.add("success-text");
+
+});
+
+// forgotten case
+let resetBtn = document.querySelector("#resetBtn");
+let demoText = document.querySelector("#demoText");
+
+resetBtn.addEventListener("click", event => {
+    // undo changes
+    //changeText
+    demoText.textContent =
+        "Click the button to modify this text using JavaScript.";
+
+    // highlight sections - try it out later
 });
